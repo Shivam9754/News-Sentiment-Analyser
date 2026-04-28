@@ -1,0 +1,5 @@
+{
+  "name": "News Sentiment & Trending Analysis",
+  "description": "A modern news aggregator with AI-powered sentiment analysis, summarization, and trending topic extraction.",
+  "requestFramePermissions": []
+}

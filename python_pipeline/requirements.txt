@@ -1,0 +1,6 @@
+feedparser==6.0.11
+vaderSentiment==3.3.2
+sumy==0.11.0
+yake==0.4.8
+pandas==2.2.1
+kaggle==1.6.6
